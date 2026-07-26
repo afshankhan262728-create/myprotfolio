@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexByte Solutions | Premium Web & App Development Services</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #030712;
+        }
+        .glow-effect {
+            box-shadow: 0 0 40px -10px rgba(6, 182, 212, 0.15);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030712;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #06b6d4;
+        }
+    </style>
+</head>
+<body class="text-slate-300 antialiased min-h-screen selection:bg-cyan-500 selection:text-slate-900">
+
+    <!-- NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/80 border-b border-slate-900">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-all">
+                    A
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight text-white">
+                    Apex<span class="bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Byte</span>
+                </span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                <a href="#home" class="text-slate-400 hover:text-white transition-colors">Home</a>
+                <a href="#tracker" class="text-slate-400 hover:text-white transition-colors">Track Project</a>
+                <a href="#services" class="text-slate-400 hover:text-white transition-colors">Services</a>
+                <a href="#calculator" class="text-cyan-400 hover:text-cyan-300 transition-colors flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span> Price Estimator
+                </a>
+                <a href="#portfolio" class="text-slate-400 hover:text-white transition-colors">Our Work</a>
+                <a href="#scheduler" class="text-slate-400 hover:text-white transition-colors">Book Call</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a href="mailto:princeafshankhan26@gmail.com" class="hidden lg:inline-flex text-slate-400 hover:text-cyan-400 items-center gap-1.5 text-xs transition-colors">
+                    <i class="far fa-envelope text-cyan-400"></i> princeafshankhan26@gmail.com
+                </a>
+                <a href="https://wa.me/9234380891" target="_blank" class="hidden sm:inline-flex bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-slate-950 font-bold px-5 py-2 rounded-xl text-xs transition-all shadow-lg shadow-cyan-500/10 hover:scale-[1.02] active:scale-[0.98]">
+                    Get Free Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative overflow-hidden pt-24 pb-20 flex items-center">
+        <!-- Glowing Orbs Background -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="absolute top-1/3 right-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center max-w-5xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-semibold tracking-wider text-cyan-400 mb-8">
+                <span class="flex h-2 w-2 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+                </span>
+                Now Engineering High-End Software & Mobile Systems
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-[1.1] mb-8">
+                Empowering Businesses With <br>
+                <span class="bg-gradient-to-r from-cyan-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">Elite Web & Mobile Solutions</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed mb-12">
+                At <span class="text-white font-semibold">ApexByte Solutions</span>, we build high-performance, secure, and visually breathtaking custom websites, complex web applications, and iOS/Android mobile apps.
+            </p>
+            <div class="flex flex-wrap justify-center gap-5">
+                <a href="#calculator" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold px-8 py-4 rounded-xl transition-all shadow-xl shadow-cyan-500/20 hover:scale-[1.02] active:scale-[0.98]">
+                    Calculate App Cost <i class="fas fa-calculator ml-2"></i>
+                </a>
+                <a href="#contact" class="bg-slate-900/80 hover:bg-slate-800 border border-slate-800 text-white font-semibold px-8 py-4 rounded-xl transition-all flex items-center gap-2">
+                    Start a Project <i class="fas fa-arrow-right text-cyan-400 text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE PROJECT TRACKER -->
+    <section id="tracker" class="py-16 border-t border-slate-900 bg-slate-950/40 relative">
+        <div class="container mx-auto px-6 max-w-4xl relative z-10">
+            <div class="bg-gradient-to-b from-slate-900/60 to-slate-950 border border-slate-800 p-8 rounded-3xl shadow-2xl">
+                <div class="text-center mb-6">
+                    <span class="text-xs uppercase tracking-widest text-cyan-400 font-bold">Client Portal</span>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">Interactive Project Tracker</h2>
+                    <p class="text-slate-400 text-xs mt-1">Enter your Mockup Project ID (e.g. <span class="text-cyan-400 font-mono">APEX-2026</span>) to view real-time production speed.</p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto mb-8">
+                    <input type="text" id="trackerInput" placeholder="Enter Project ID (APEX-2026)" class="w-full px-5 py-3 rounded-xl bg-slate-950 border border-slate-800 text-white text-sm focus:outline-none focus:ring-1 focus:ring-cyan-500 uppercase">
+                    <button onclick="trackProject()" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-lg shadow-cyan-500/10">
+                        Check Progress
+                    </button>
+                </div>
+
+                <!-- Tracker Output Widget -->
+                <div id="trackerDisplay" class="hidden border-t border-slate-800/80 pt-6">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="text-xs font-mono text-slate-500">PROJECT CODE:</span>
+                            <span id="displayProjCode" class="text-sm font-bold text-white block">APEX-2026</span>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-slate-500 block text-left md:text-right">CURRENT STATUS:</span>
+                            <span id="displayProjStatus" class="text-sm font-bold text-yellow-400 block">System Designing</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-6">
+                        <div class="flex justify-between text-xs font-semibold mb-2">
+                            <span>Development Speed</span>
+                            <span id="displayPercent" class="text-cyan-400">75%</span>
+                        </div>
+                        <div class="w-full bg-slate-950 h-3 rounded-full overflow-hidden p-[2px] border border-slate-900">
+                            <div id="displayProgressBar" class="bg-gradient-to-r from-cyan-500 to-indigo-600 h-full rounded-full transition-all duration-1000" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Milestone Checkpoints -->
+                    <div class="grid sm:grid-cols-3 gap-4 text-xs">
+                        <div id="step1" class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-950 border border-slate-900 text-slate-400">
+                            <i class="fas fa-circle-check text-cyan-400"></i>
+                            <div>
+                                <p class="font-bold text-white text-[11px]">Milestone 1</p>
+                                <p class="text-[10px]">Architecture Design</p>
+                            </div>
+                        </div>
+                        <div id="step2" class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-950 border border-slate-900 text-slate-400">
+                            <i class="fas fa-spinner animate-spin text-indigo-400"></i>
+                            <div>
+                                <p class="font-bold text-white text-[11px]">Milestone 2</p>
+                                <p class="text-[10px]">Coding Phase</p>
+                            </div>
+                        </div>
+                        <div id="step3" class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-950 border border-slate-900 text-slate-400">
+                            <i class="far fa-circle text-slate-600"></i>
+                            <div>
+                                <p class="font-bold text-white text-[11px]">Milestone 3</p>
+                                <p class="text-[10px]">SLA Handover</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES SECTION -->
+    <section id="services" class="py-20 border-t border-slate-900 bg-slate-950/20">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Expertise</h2>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-white mb-6">Our Development Ecosystem</h3>
+                <p class="text-slate-400 text-base leading-relaxed">We engineer custom software, websites, and cross-platform mobile apps using lightning-fast database structures and clean interface structures.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Service 1: Custom Web App -->
+                <div class="bg-slate-900/30 border border-slate-800 p-8 rounded-3xl glow-effect hover:border-cyan-500/30 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-2xl mb-8 group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">Web App Development</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6">
+                        From custom dashboards to premium e-commerce pipelines. We program responsive, secure, and fast web portals that resize dynamically.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">NextJS / React</span>
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">Tailwind CSS</span>
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">Node / Express</span>
+                    </div>
+                </div>
+
+                <!-- Service 2: Mobile Apps -->
+                <div class="bg-slate-900/30 border border-slate-800 p-8 rounded-3xl glow-effect hover:border-indigo-500/30 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-2xl mb-8 group-hover:bg-indigo-500 group-hover:text-slate-950 transition-all">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">Mobile App Engineering</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6">
+                        Dual iOS & Android apps designed with stateful responsive panels, secure payment gates, API modules, and beautiful transitions.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">Flutter</span>
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">React Native</span>
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">Firebase API</span>
+                    </div>
+                </div>
+
+                <!-- Service 3: Custom Databases & Ecomm -->
+                <div class="bg-slate-900/30 border border-slate-800 p-8 rounded-3xl glow-effect hover:border-purple-500/30 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-500/10 flex items-center justify-center text-purple-400 text-2xl mb-8 group-hover:bg-purple-500 group-hover:text-slate-950 transition-all">
+                        <i class="fas fa-cubes"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">E-Commerce Ecosystems</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-6">
+                        Premium shopping panels integrated with secure Stripe or WooCommerce engines, detailed CRM panels, and dynamic search layouts.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">WooCommerce</span>
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">Shopify Engine</span>
+                        <span class="text-[10px] bg-slate-950 text-slate-400 border border-slate-800 px-2.5 py-1 rounded-md">MongoDB / MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE TECH-STACK GRID -->
+    <section id="tech-interactive" class="py-16 border-t border-slate-900 bg-slate-950/40">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">Tech Deck</span>
+                <h3 class="text-2xl md:text-3xl font-extrabold text-white mt-1">Interactive Tech Stack Explorer</h3>
+                <p class="text-slate-400 text-xs mt-1">Click on any core programming tool below to preview how we structure its system architecture.</p>
+            </div>
+
+            <!-- Icons Panel -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <button onclick="selectTech('react')" class="tech-tab-btn flex flex-col items-center justify-center p-6 rounded-2xl border border-slate-800 bg-slate-950/60 hover:border-cyan-500/40 transition-all duration-300">
+                    <i class="fab fa-react text-4xl text-cyan-400 mb-3"></i>
+                    <span class="text-white text-xs font-bold font-mono">React / Next.JS</span>
+                </button>
+                <button onclick="selectTech('flutter')" class="tech-tab-btn flex flex-col items-center justify-center p-6 rounded-2xl border border-slate-800 bg-slate-950/60 hover:border-indigo-500/40 transition-all duration-300">
+                    <i class="fas fa-mobile-alt text-4xl text-indigo-400 mb-3"></i>
+                    <span class="text-white text-xs font-bold font-mono">Flutter Framework</span>
+                </button>
+                <button onclick="selectTech('python')" class="tech-tab-btn flex flex-col items-center justify-center p-6 rounded-2xl border border-slate-800 bg-slate-950/60 hover:border-yellow-500/40 transition-all duration-300">
+                    <i class="fab fa-python text-4xl text-yellow-400 mb-3"></i>
+                    <span class="text-white text-xs font-bold font-mono">Python Engines</span>
+                </button>
+                <button onclick="selectTech('node')" class="tech-tab-btn flex flex-col items-center justify-center p-6 rounded-2xl border border-slate-800 bg-slate-950/60 hover:border-green-500/40 transition-all duration-300">
+                    <i class="fab fa-node-js text-4xl text-green-400 mb-3"></i>
+                    <span class="text-white text-xs font-bold font-mono">NodeJS Server</span>
+                </button>
+            </div>
+
+            <!-- Dynamic Detail Panel -->
+            <div id="techDetailPanel" class="bg-slate-950 border border-slate-800/80 p-6 rounded-3xl min-h-[160px] flex items-center justify-center text-center">
+                <div id="techPlaceholder" class="text-slate-500">
+                    <i class="fas fa-info-circle text-2xl mb-2 text-indigo-500"></i>
+                    <p class="text-xs">Click a stack button above to visualize coding details, latency metrics, and performance pipelines.</p>
+                </div>
+                <div id="techContentReact" class="hidden text-left w-full">
+                    <h4 class="text-cyan-400 font-bold font-mono text-sm mb-2"><i class="fab fa-react mr-1.5"></i> REACT / NEXT.JS FRONTEND ARCHITECTURE</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-4">We configure Server-Side Rendering (SSR) along with static layout caches. This reduces Initial Server Response Times to under <span class="text-white font-bold">120ms</span>, ensuring perfect Google Lighthouse page-speed indexing.</p>
+                    <div class="flex flex-wrap gap-2 text-[10px]">
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">Vercel Edge CDN</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">State Management (Redux/Zustand)</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">Strict TypeScript Control</span>
+                    </div>
+                </div>
+                <div id="techContentFlutter" class="hidden text-left w-full">
+                    <h4 class="text-indigo-400 font-bold font-mono text-sm mb-2"><i class="fas fa-mobile-alt mr-1.5"></i> FLUTTER APP ARCHITECTURE</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-4">We structure cross-platform engines using clean BLoC / Provider state management. Flutter compiled views render fluidly at <span class="text-white font-bold">60-120 FPS</span> on both iOS and Android platforms.</p>
+                    <div class="flex flex-wrap gap-2 text-[10px]">
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">BLoC Pattern Code</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">Native Bridges (Swift/Kotlin)</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">Secured Local SQLite</span>
+                    </div>
+                </div>
+                <div id="techContentPython" class="hidden text-left w-full">
+                    <h4 class="text-yellow-400 font-bold font-mono text-sm mb-2"><i class="fab fa-python mr-1.5"></i> PYTHON BACKEND & SCRAPING ENGINE</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-4">For processing massive scrapers, scheduling automation runs, and artificial intelligence routines. We build asynchronous Django/FastAPI nodes configured for seamless JSON transactions.</p>
+                    <div class="flex flex-wrap gap-2 text-[10px]">
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">FastAPI Async Systems</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">PostgreSQL integration</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">Celery Task Managers</span>
+                    </div>
+                </div>
+                <div id="techContentNode" class="hidden text-left w-full">
+                    <h4 class="text-green-400 font-bold font-mono text-sm mb-2"><i class="fab fa-node-js mr-1.5"></i> NODEJS / EXPRESS SERVER SYSTEMS</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-4">Non-blocking database servers optimized for handling rapid requests, authentication layers, real-time message sockets, and microservice pipelines with extreme safety protocols.</p>
+                    <div class="flex flex-wrap gap-2 text-[10px]">
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">WebSockets Integration</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">JWT Authentication Guard</span>
+                        <span class="bg-slate-900 text-slate-400 border border-slate-800 px-2 py-1 rounded-md">MongoDB cluster databases</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE COST ESTIMATOR (PRICE CALCULATOR) -->
+    <section id="calculator" class="py-24 border-t border-slate-900">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Transparency</h2>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-white mb-6">Calculate Project Cost Instantly</h3>
+                <p class="text-slate-400 max-w-2xl mx-auto text-sm">Select your desired features and design options below. Our calculator will instantly estimate the budget range and delivery schedule.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 bg-slate-900/40 border border-slate-800 p-8 md:p-12 rounded-3xl shadow-2xl relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent pointer-events-none"></div>
+                
+                <!-- Left: Controls -->
+                <div class="lg:col-span-7 space-y-8 relative z-10">
+                    <!-- Project Type -->
+                    <div>
+                        <label class="block text-white font-bold mb-3 text-sm">1. Choose Project Type</label>
+                        <div class="grid grid-cols-2 gap-4">
+                            <label class="flex flex-col items-center justify-center p-4 rounded-xl border border-slate-800 bg-slate-950/80 hover:border-cyan-500/50 cursor-pointer transition-all text-center">
+                                <input type="radio" name="projectType" value="web" checked class="sr-only" onchange="calculatePrice()">
+                                <i class="fas fa-globe text-2xl text-cyan-400 mb-2"></i>
+                                <span class="text-white font-bold text-sm">Website / Web App</span>
+                            </label>
+                            <label class="flex flex-col items-center justify-center p-4 rounded-xl border border-slate-800 bg-slate-950/80 hover:border-cyan-500/50 cursor-pointer transition-all text-center">
+                                <input type="radio" name="projectType" value="mobile" class="sr-only" onchange="calculatePrice()">
+                                <i class="fas fa-mobile-alt text-2xl text-indigo-400 mb-2"></i>
+                                <span class="text-white font-bold text-sm">Mobile Application</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Page/Screen Count -->
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <label class="text-white font-bold text-sm">2. Number of Pages / Screens</label>
+                            <span id="pageCountValue" class="text-cyan-400 font-bold">5 Pages</span>
+                        </div>
+                        <input type="range" id="pages" min="1" max="25" value="5" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400" oninput="updatePageCount(this.value)">
+                    </div>
+
+                    <!-- Features -->
+                    <div>
+                        <label class="block text-white font-bold mb-4 text-sm">3. Add-on Functional Features</label>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <label class="flex items-center gap-3 p-4 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-950/80 cursor-pointer transition-all">
+                                <input type="checkbox" id="feat_ecommerce" value="250" class="w-4 h-4 accent-cyan-400" onchange="calculatePrice()">
+                                <div>
+                                    <span class="block text-white text-xs font-bold">E-Commerce Setup</span>
+                                    <span class="text-[10px] text-slate-500">Cart, checkout & payments</span>
+                                </div>
+                            </label>
+                            <label class="flex items-center gap-3 p-4 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-950/80 cursor-pointer transition-all">
+                                <input type="checkbox" id="feat_auth" value="100" class="w-4 h-4 accent-cyan-400" onchange="calculatePrice()">
+                                <div>
+                                    <span class="block text-white text-xs font-bold">User Registration / Login</span>
+                                    <span class="text-[10px] text-slate-500">OTP, Google Sign-in & Profile</span>
+                                </div>
+                            </label>
+                            <label class="flex items-center gap-3 p-4 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-950/80 cursor-pointer transition-all">
+                                <input type="checkbox" id="feat_admin" value="150" class="w-4 h-4 accent-cyan-400" onchange="calculatePrice()">
+                                <div>
+                                    <span class="block text-white text-xs font-bold">Admin Panel / CMS</span>
+                                    <span class="text-[10px] text-slate-500">Manage products, users, data</span>
+                                </div>
+                            </label>
+                            <label class="flex items-center gap-3 p-4 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-950/80 cursor-pointer transition-all">
+                                <input type="checkbox" id="feat_chat" value="180" class="w-4 h-4 accent-cyan-400" onchange="calculatePrice()">
+                                <div>
+                                    <span class="block text-white text-xs font-bold">Live Chat / Messaging</span>
+                                    <span class="text-[10px] text-slate-500">Real-time user chatting support</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Output Panel -->
+                <div class="lg:col-span-5 bg-slate-950 border border-slate-800/80 p-6 md:p-8 rounded-2xl flex flex-col justify-between relative z-10 text-center lg:text-left">
+                    <div>
+                        <h4 class="text-xs uppercase tracking-widest text-slate-500 font-bold mb-4">Estimated Range</h4>
+                        <div class="text-4xl md:text-5xl font-black text-white mb-2 tracking-tight">
+                            $<span id="estimatedPrice">350</span>
+                        </div>
+                        <p class="text-slate-500 text-xs mb-6">Starting price indicator for custom premium product.</p>
+
+                        <div class="space-y-4 border-t border-slate-850 pt-6 text-left text-xs">
+                            <div class="flex justify-between items-center">
+                                <span class="text-slate-400">Timeline:</span>
+                                <span id="estimatedTimeline" class="text-white font-bold">7 - 12 Working Days</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-slate-400">Design Layout:</span>
+                                <span class="text-cyan-400 font-bold">Premium & Custom UI</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-slate-400">Support Included:</span>
+                                <span class="text-indigo-400 font-bold">30 Days SLA Support</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <button onclick="sendCalculatedQuote()" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 hover:opacity-95 text-slate-950 font-extrabold tracking-wide text-xs transition-all shadow-lg shadow-cyan-500/10">
+                            Claim This Price Over WhatsApp <i class="fab fa-whatsapp ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE MEETING SCHEDULER -->
+    <section id="scheduler" class="py-20 border-t border-slate-900 bg-slate-950/20 relative">
+        <div class="container mx-auto px-6 max-w-4xl relative z-10">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">Consultation</span>
+                <h3 class="text-3xl font-extrabold text-white mt-1">Book a Free 15-Min Strategy Session</h3>
+                <p class="text-slate-400 text-sm mt-1">Pick a convenient date and time to lock in your strategy call slot.</p>
+            </div>
+
+            <div class="bg-[#121a2e]/40 border border-slate-800 p-8 rounded-3xl grid md:grid-cols-2 gap-8 shadow-2xl">
+                <!-- Date Selector Card -->
+                <div>
+                    <label class="block text-white font-bold text-xs uppercase tracking-widest mb-3">1. Select Target Date</label>
+                    <input type="date" id="schedulerDate" class="w-full px-5 py-4 rounded-xl bg-slate-950 border border-slate-800 text-white text-sm focus:outline-none focus:ring-1 focus:ring-cyan-500" min="2026-06-27">
+                </div>
+                <!-- Slot Selector Card -->
+                <div>
+                    <label class="block text-white font-bold text-xs uppercase tracking-widest mb-3">2. Choose Time Slot (PKT)</label>
+                    <div class="grid grid-cols-2 gap-2" id="timeSlotsContainer">
+                        <button onclick="selectTimeSlot('11:00 AM')" class="time-slot-btn px-4 py-3 rounded-xl border border-slate-800 bg-slate-950 text-xs font-bold text-slate-400 hover:border-cyan-500 transition-all">11:00 AM</button>
+                        <button onclick="selectTimeSlot('02:00 PM')" class="time-slot-btn px-4 py-3 rounded-xl border border-slate-800 bg-slate-950 text-xs font-bold text-slate-400 hover:border-cyan-500 transition-all">02:00 PM</button>
+                        <button onclick="selectTimeSlot('04:00 PM')" class="time-slot-btn px-4 py-3 rounded-xl border border-slate-800 bg-slate-950 text-xs font-bold text-slate-400 hover:border-cyan-500 transition-all">04:00 PM</button>
+                        <button onclick="selectTimeSlot('08:30 PM')" class="time-slot-btn px-4 py-3 rounded-xl border border-slate-800 bg-slate-950 text-xs font-bold text-slate-400 hover:border-cyan-500 transition-all">08:30 PM</button>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 border-t border-slate-800/80 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="text-center md:text-left">
+                        <span class="text-xs text-slate-500 uppercase tracking-wider block">SELECTED SCHEDULE:</span>
+                        <span id="displaySelectedTime" class="text-cyan-400 font-bold text-sm block mt-0.5">Please choose a date and select a time slot.</span>
+                    </div>
+                    <button onclick="dispatchScheduler()" class="bg-gradient-to-r from-cyan-500 to-indigo-600 hover:opacity-95 text-slate-950 font-black px-8 py-3.5 rounded-xl text-xs shadow-lg transition-all">
+                        Confirm & Book Call via WhatsApp <i class="fab fa-whatsapp ml-1.5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILTERABLE PORTFOLIO SECTION -->
+    <section id="portfolio" class="py-24 border-t border-slate-900 bg-slate-950/30">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Portfolio</h2>
+                    <h3 class="text-3xl md:text-5xl font-extrabold text-white">Our Masterpieces</h3>
+                </div>
+                <!-- Filter Tabs -->
+                <div class="flex gap-2 bg-slate-900 p-1 rounded-xl self-start border border-slate-800">
+                    <button onclick="filterPortfolio('all')" id="tab-all" class="px-4 py-2 rounded-lg text-xs font-bold text-white bg-cyan-500 transition-all">All Projects</button>
+                    <button onclick="filterPortfolio('web')" id="tab-web" class="px-4 py-2 rounded-lg text-xs font-bold text-slate-400 hover:text-white transition-all">Websites</button>
+                    <button onclick="filterPortfolio('mobile')" id="tab-mobile" class="px-4 py-2 rounded-lg text-xs font-bold text-slate-400 hover:text-white transition-all">Mobile Apps</button>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Web -->
+                <div class="portfolio-item web bg-slate-900/20 border border-slate-850 rounded-3xl overflow-hidden group hover:border-cyan-500/30 transition-all">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950 flex items-center justify-center">
+                        <div class="p-6 text-center text-xs text-cyan-400 font-mono">
+                            <i class="fas fa-shopping-cart text-3xl mb-2"></i>
+                            <p class="font-bold">[ Premium E-Commerce Platform ]</p>
+                            <div class="text-[9px] text-slate-500 mt-2">Next.js + Stripe Architecture</div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-wider text-cyan-400 font-bold">E-Commerce System</span>
+                        <h4 class="text-lg font-extrabold text-white mt-1 mb-2">Zephyr Fashion Store</h4>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-4">A high-speed shopping marketplace featuring instant updates and payment processing.</p>
+                        <a href="https://wa.me/9234380891" target="_blank" class="text-xs font-bold text-white hover:text-cyan-400 inline-flex items-center gap-1.5 transition-colors">
+                            Check Case Study <i class="fas fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Mobile -->
+                <div class="portfolio-item mobile bg-slate-900/20 border border-slate-850 rounded-3xl overflow-hidden group hover:border-indigo-500/30 transition-all">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950 flex items-center justify-center">
+                        <div class="p-6 text-center text-xs text-indigo-400 font-mono">
+                            <i class="fas fa-heartbeat text-3xl mb-2"></i>
+                            <p class="font-bold">[ Mobile Fitness App ]</p>
+                            <div class="text-[9px] text-slate-500 mt-2">Flutter Cross-Platform Engine</div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-wider text-indigo-400 font-bold">Mobile App</span>
+                        <h4 class="text-lg font-extrabold text-white mt-1 mb-2">Pulse Health Tracker</h4>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-4">Real-time dynamic heart tracking App connected with smart BLE wearables.</p>
+                        <a href="https://wa.me/9234380891" target="_blank" class="text-xs font-bold text-white hover:text-indigo-400 inline-flex items-center gap-1.5 transition-colors">
+                            Check Case Study <i class="fas fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Web -->
+                <div class="portfolio-item web bg-slate-900/20 border border-slate-850 rounded-3xl overflow-hidden group hover:border-cyan-500/30 transition-all">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950 flex items-center justify-center">
+                        <div class="p-6 text-center text-xs text-cyan-400 font-mono">
+                            <i class="fas fa-chart-line text-3xl mb-2"></i>
+                            <p class="font-bold">[ Premium SaaS Dashboard ]</p>
+                            <div class="text-[9px] text-slate-500 mt-2">React, Tailwind & Supabase</div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-wider text-cyan-400 font-bold">SaaS Platform</span>
+                        <h4 class="text-lg font-extrabold text-white mt-1 mb-2">Optima CRM Tool</h4>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-4">An ultimate workspace dashboard system built for small businesses to manage leads.</p>
+                        <a href="https://wa.me/9234380891" target="_blank" class="text-xs font-bold text-white hover:text-cyan-400 inline-flex items-center gap-1.5 transition-colors">
+                            Check Case Study <i class="fas fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="py-20 border-t border-slate-900 bg-[#0d1321]">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <span class="text-xs uppercase tracking-widest text-cyan-400 font-bold">Social Proof</span>
+            <h3 class="text-3xl font-extrabold text-white mt-1 mb-10">Client Feedback</h3>
+
+            <div class="relative overflow-hidden min-h-[220px] bg-slate-950 border border-slate-850 p-8 rounded-3xl shadow-2xl flex flex-col justify-between">
+                <!-- Testimonial Content Wrapper -->
+                <div class="flex justify-center mb-6">
+                    <div class="flex text-yellow-500 gap-1 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <p id="testimonialText" class="text-slate-300 text-sm md:text-base italic leading-relaxed transition-all duration-300">
+                        "ApexByte Solutions ne hamare business ke liye ek high-end NextJS platform build kiya. Unka development speed aur pricing calculator ekdum transparent aur perfect hai. Highly recommended!"
+                    </p>
+                </div>
+
+                <div>
+                    <h5 id="testimonialAuthor" class="text-white font-bold text-xs uppercase tracking-widest transition-all duration-300">Farhan Shah</h5>
+                    <span id="testimonialRole" class="text-slate-500 text-[10px] transition-all duration-300">CEO, ZEPHYR FASHIONS</span>
+                </div>
+
+                <!-- Slide Buttons -->
+                <div class="flex justify-center gap-3 mt-6">
+                    <button onclick="prevTestimonial()" class="w-8 h-8 rounded-full border border-slate-800 bg-slate-950 text-xs hover:border-cyan-500 hover:text-cyan-400 flex items-center justify-center transition-all"><i class="fas fa-chevron-left"></i></button>
+                    <button onclick="nextTestimonial()" class="w-8 h-8 rounded-full border border-slate-800 bg-slate-950 text-xs hover:border-cyan-500 hover:text-cyan-400 flex items-center justify-center transition-all"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-24 border-t border-slate-900 bg-slate-950/20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Assurance</h2>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-white">Frequently Asked Questions</h3>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Accordion 1 -->
+                <div class="border border-slate-850 rounded-2xl bg-slate-900/30 overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-6 text-left text-white font-bold hover:bg-slate-900/50 transition-colors focus:outline-none" onclick="toggleFaq(1)">
+                        <span>Kya aap customized website aur application ka support dete hain?</span>
+                        <i id="faq-icon-1" class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-ans-1" class="max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="p-6 pt-0 text-slate-400 text-xs leading-relaxed border-t border-slate-850">
+                            Ji bilkul! Hum har project deliver karne ke baad aapko 30 Days ka free deployment/maintenance support dete hain. Isme backend server checks aur bugs handling shamil hain.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion 2 -->
+                <div class="border border-slate-850 rounded-2xl bg-slate-900/30 overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-6 text-left text-white font-bold hover:bg-slate-900/50 transition-colors focus:outline-none" onclick="toggleFaq(2)">
+                        <span>Aik standard E-Commerce web engine banne me kitna waqt lagta hai?</span>
+                        <i id="faq-icon-2" class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-ans-2" class="max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="p-6 pt-0 text-slate-400 text-xs leading-relaxed border-t border-slate-850">
+                            Aik advanced e-commerce engine platform normal flow me 7 se 15 days ke andar build ho jata hai. Agar custom multi-vendor system banana ho toh timeline requirements ke hisab se finalize ki jati hai.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion 3 -->
+                <div class="border border-slate-850 rounded-2xl bg-slate-900/30 overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-6 text-left text-white font-bold hover:bg-slate-900/50 transition-colors focus:outline-none" onclick="toggleFaq(3)">
+                        <span>Kya main code optimization ke baad website hosting khud le sakta hon?</span>
+                        <i id="faq-icon-3" class="fas fa-chevron-down text-cyan-400 transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-ans-3" class="max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="p-6 pt-0 text-slate-400 text-xs leading-relaxed border-t border-slate-850">
+                            Ji haan! Hum code ka complete hand-over provide karte hain. Aap chahein toh hosting humse set karwa sakte hain ya phir apni pasand ke provider par deploy karwa sakte hain.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMART LEAD FORM SECTION -->
+    <section id="contact" class="py-24 border-t border-slate-900 bg-slate-950/60 relative">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Initiation</h2>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-white mb-6">Pitch Your Requirement</h3>
+                <p class="text-slate-400 max-w-2xl mx-auto text-sm">Fill details to direct-connect with our backend team or choose your preferred communication medium below.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Column: Contact Cards -->
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="bg-slate-900/40 p-6 border border-slate-800 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-cyan-500/5 rounded-full blur-xl"></div>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg mb-4">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4 class="text-white font-bold text-sm mb-1">WhatsApp Chat</h4>
+                        <p class="text-xs text-slate-500 mb-4">For fast & real-time discussions.</p>
+                        <a href="https://wa.me/9234380891" target="_blank" class="text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5 transition-colors">
+                            +92 343 80891 <i class="fas fa-external-link-alt text-[10px]"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-slate-900/40 p-6 border border-slate-800 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-indigo-500/5 rounded-full blur-xl"></div>
+                        <div class="w-10 h-10 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 text-lg mb-4">
+                            <i class="far fa-envelope"></i>
+                        </div>
+                        <h4 class="text-white font-bold text-sm mb-1">Email Inquiry</h4>
+                        <p class="text-xs text-slate-500 mb-4">For corporate RFPs and proposals.</p>
+                        <a href="mailto:princeafshankhan26@gmail.com" class="text-xs font-bold text-indigo-400 hover:text-indigo-300 flex items-center gap-1.5 transition-colors break-all">
+                            princeafshankhan26@gmail.com <i class="fas fa-envelope-open text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Lead Form -->
+                <div class="lg:col-span-8">
+                    <form id="leadForm" onsubmit="dispatchWhatsAppForm(event)" class="space-y-6 bg-slate-900/40 p-8 md:p-10 border border-slate-800 rounded-3xl relative z-10">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-white text-xs font-bold uppercase tracking-wider mb-2">Your Name</label>
+                                <input type="text" id="form_name" required class="w-full px-5 py-4 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-500/80 text-white text-sm focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-white text-xs font-bold uppercase tracking-wider mb-2">WhatsApp / Phone Number</label>
+                                <input type="tel" id="form_phone" required class="w-full px-5 py-4 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-500/80 text-white text-sm focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-white text-xs font-bold uppercase tracking-wider mb-2">Project Service Needed</label>
+                            <select id="form_service" class="w-full px-5 py-4 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-500/80 text-white text-sm focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all">
+                                <option value="Custom E-Commerce Engine">Custom E-Commerce Engine</option>
+                                <option value="SaaS or Web Application">SaaS or Web Application</option>
+                                <option value="Android & iOS Hybrid App">Android & iOS Hybrid App</option>
+                                <option value="Standard Corporate Website">Standard Corporate Website</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-white text-xs font-bold uppercase tracking-wider mb-2">Detailed Project Brief</label>
+                            <textarea id="form_brief" rows="4" required class="w-full px-5 py-4 rounded-xl bg-slate-950 border border-slate-800 focus:border-cyan-500/80 text-white text-sm focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all" placeholder="Explain your design ideas, target clients, budget range..."></textarea>
+                        </div>
+
+                        <div class="pt-4">
+                            <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 hover:opacity-95 text-slate-950 font-black tracking-wider text-xs transition-all shadow-xl shadow-cyan-500/10">
+                                Submit & Send Direct WhatsApp Inquiry <i class="fab fa-whatsapp ml-1.5 text-lg"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-900 bg-slate-950 py-12 text-center text-xs text-slate-500">
+        <div class="container mx-auto px-6">
+            <p class="mb-4 text-white text-sm font-semibold tracking-wide">
+                Apex<span class="bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Byte</span> Solutions
+            </p>
+            <p class="mb-2">&copy; 2026 ApexByte Solutions. Powered by robust development models.</p>
+            <p class="mb-2 text-slate-400">
+                <a href="mailto:princeafshankhan26@gmail.com" class="hover:text-cyan-400 transition-colors mx-2">princeafshankhan26@gmail.com</a> | 
+                <a href="https://wa.me/9234380891" target="_blank" class="hover:text-cyan-400 transition-colors mx-2">+92 343 80891</a>
+            </p>
+            <p class="text-[10px] text-slate-600">All architectures designed and coded under high-security guidelines.</p>
+        </div>
+    </footer>
+
+    <!-- AUTOMATED CHAT HELPER WIDGET -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <!-- Chat trigger button -->
+        <button onclick="toggleChatbot()" class="w-14 h-14 rounded-full bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white shadow-2xl hover:scale-105 active:scale-95 transition-all relative">
+            <i class="fas fa-comment-dots text-xl"></i>
+            <span class="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-green-500 border border-slate-950 animate-pulse"></span>
+        </button>
+
+        <!-- Chat Container -->
+        <div id="chatbotBox" class="hidden absolute bottom-16 right-0 w-80 md:w-96 bg-slate-950 border border-slate-800 rounded-3xl shadow-2xl overflow-hidden flex flex-col glow-effect">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-slate-900 to-slate-950 px-5 py-4 border-b border-slate-900 flex justify-between items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse"></div>
+                    <div>
+                        <span class="text-xs font-bold text-white block">ApexBot Helper</span>
+                        <span class="text-[9px] text-slate-500 block">Instant Automated Support</span>
+                    </div>
+                </div>
+                <button onclick="toggleChatbot()" class="text-slate-500 hover:text-white transition-colors text-xs"><i class="fas fa-times"></i></button>
+            </div>
+            <!-- Messages display -->
+            <div id="chatMessages" class="p-5 h-64 overflow-y-auto space-y-4 text-xs">
+                <!-- Welcome Msg -->
+                <div class="flex items-start gap-2.5 max-w-[85%]">
+                    <div class="w-6 h-6 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-[10px] shrink-0 font-bold">A</div>
+                    <div class="bg-slate-900 border border-slate-850 p-3 rounded-2xl rounded-tl-none">
+                        <p class="text-slate-300">Asalam-o-Alaikum! Main ApexByte Solutions ka smart chatbot hoon. Aapko kis service ki information chahiye?</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Options list -->
+            <div class="px-5 pb-3 border-t border-slate-900/80 pt-3 bg-slate-900/20">
+                <div class="flex flex-wrap gap-1.5">
+                    <button onclick="botTrigger('web')" class="bg-slate-950 border border-slate-850 hover:border-cyan-500/50 text-[10px] font-medium text-slate-400 px-3 py-1.5 rounded-lg transition-all">Web Designing</button>
+                    <button onclick="botTrigger('app')" class="bg-slate-950 border border-slate-850 hover:border-indigo-500/50 text-[10px] font-medium text-slate-400 px-3 py-1.5 rounded-lg transition-all">App Engineering</button>
+                    <button onclick="botTrigger('pricing')" class="bg-slate-950 border border-slate-850 hover:border-purple-500/50 text-[10px] font-medium text-slate-400 px-3 py-1.5 rounded-lg transition-all">Pricing Plans</button>
+                </div>
+            </div>
+            <!-- Chat Input footer redirect -->
+            <div class="p-3 bg-slate-950 border-t border-slate-900">
+                <a href="https://wa.me/9234380891" target="_blank" class="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-slate-950 font-black text-xs block text-center transition-all hover:opacity-95">
+                    Connect Live on WhatsApp <i class="fab fa-whatsapp ml-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const WHATSAPP_NUM = "9234380891";
+
+        // MOCK PROJECT DATA FOR CLIENT PORTAL
+        const projectRegistry = {
+            "APEX-2026": {
+                percent: 85,
+                status: "Coding Phase (Backend & API Verification)",
+                steps: [true, true, false]
+            },
+            "ZEPHYR-99": {
+                percent: 100,
+                status: "SLA Completed & Handed Over ✅",
+                steps: [true, true, true]
+            },
+            "HEALTH-APP": {
+                percent: 30,
+                status: "UI Design Phase Approved",
+                steps: [true, false, false]
+            }
+        };
+
+        function trackProject() {
+            const code = document.getElementById('trackerInput').value.trim().toUpperCase();
+            const display = document.getElementById('trackerDisplay');
+            
+            // Set dynamic visual updates
+            const pCode = document.getElementById('displayProjCode');
+            const pStatus = document.getElementById('displayProjStatus');
+            const pPercent = document.getElementById('displayPercent');
+            const pBar = document.getElementById('displayProgressBar');
+            const step1 = document.getElementById('step1');
+            const step2 = document.getElementById('step2');
+            const step3 = document.getElementById('step3');
+
+            if (projectRegistry[code]) {
+                const proj = projectRegistry[code];
+                display.classList.remove('hidden');
+                pCode.innerText = code;
+                pStatus.innerText = proj.status;
+                pPercent.innerText = proj.percent + "%";
+                pBar.style.width = proj.percent + "%";
+
+                // Setup indicators
+                step1.innerHTML = proj.steps[0] ? '<i class="fas fa-circle-check text-cyan-400"></i><div><p class="font-bold text-white text-[11px]">Milestone 1</p><p class="text-[10px]">Approved</p></div>' : '<i class="far fa-circle text-slate-600"></i><div><p class="font-bold text-white text-[11px]">Milestone 1</p><p class="text-[10px]">Pending</p></div>';
+                step2.innerHTML = proj.steps[1] ? '<i class="fas fa-circle-check text-indigo-400"></i><div><p class="font-bold text-white text-[11px]">Milestone 2</p><p class="text-[10px]">Completed</p></div>' : '<i class="fas fa-spinner animate-spin text-slate-600"></i><div><p class="font-bold text-white text-[11px]">Milestone 2</p><p class="text-[10px]">Coding Phase</p></div>';
+                step3.innerHTML = proj.steps[2] ? '<i class="fas fa-circle-check text-purple-400"></i><div><p class="font-bold text-white text-[11px]">Milestone 3</p><p class="text-[10px]">Active Deployment</p></div>' : '<i class="far fa-circle text-slate-600"></i><div><p class="font-bold text-white text-[11px]">Milestone 3</p><p class="text-[10px]">SLA Handover</p></div>';
+            } else {
+                // If code not registered, build mockup dynamically for user's fun
+                display.classList.remove('hidden');
+                pCode.innerText = code;
+                pStatus.innerText = "Processing System Architecture Verification";
+                pPercent.innerText = "15%";
+                pBar.style.width = "15%";
+                step1.innerHTML = '<i class="fas fa-spinner animate-spin text-cyan-400"></i><div><p class="font-bold text-white text-[11px]">Milestone 1</p><p class="text-[10px]">Structuring</p></div>';
+                step2.innerHTML = '<i class="far fa-circle text-slate-600"></i><div><p class="font-bold text-white text-[11px]">Milestone 2</p><p class="text-[10px]">Pending</p></div>';
+                step3.innerHTML = '<i class="far fa-circle text-slate-600"></i><div><p class="font-bold text-white text-[11px]">Milestone 3</p><p class="text-[10px]">Pending</p></div>';
+            }
+        }
+
+        // INTERACTIVE TECH DECK EXTENSION SYSTEM
+        function selectTech(id) {
+            // Hide all details
+            document.getElementById('techPlaceholder').classList.add('hidden');
+            document.getElementById('techContentReact').classList.add('hidden');
+            document.getElementById('techContentFlutter').classList.add('hidden');
+            document.getElementById('techContentPython').classList.add('hidden');
+            document.getElementById('techContentNode').classList.add('hidden');
+
+            // Show matching detail panel
+            if (id === 'react') document.getElementById('techContentReact').classList.remove('hidden');
+            if (id === 'flutter') document.getElementById('techContentFlutter').classList.remove('hidden');
+            if (id === 'python') document.getElementById('techContentPython').classList.remove('hidden');
+            if (id === 'node') document.getElementById('techContentNode').classList.remove('hidden');
+        }
+
+        // Dynamic Cost calculation algorithm
+        function updatePageCount(value) {
+            document.getElementById('pageCountValue').innerText = value + " Pages";
+            calculatePrice();
+        }
+
+        function calculatePrice() {
+            const projectType = document.querySelector('input[name="projectType"]:checked').value;
+            const pages = parseInt(document.getElementById('pages').value);
+            
+            let basePrice = 200;
+            let timelineDaysMin = 5;
+            let timelineDaysMax = 8;
+
+            if (projectType === 'mobile') {
+                basePrice = 400;
+                timelineDaysMin = 10;
+                timelineDaysMax = 15;
+            }
+
+            const pagesCost = pages * 30; 
+            let featuresCost = 0;
+
+            const ecommerce = document.getElementById('feat_ecommerce');
+            const auth = document.getElementById('feat_auth');
+            const admin = document.getElementById('feat_admin');
+            const chat = document.getElementById('feat_chat');
+
+            if (ecommerce.checked) featuresCost += parseInt(ecommerce.value);
+            if (auth.checked) featuresCost += parseInt(auth.value);
+            if (admin.checked) featuresCost += parseInt(admin.value);
+            if (chat.checked) featuresCost += parseInt(chat.value);
+
+            const finalEstimate = basePrice + pagesCost + featuresCost;
+            document.getElementById('estimatedPrice').innerText = finalEstimate;
+
+            const finalTimelineDaysMin = timelineDaysMin + Math.floor(pages / 3);
+            const finalTimelineDaysMax = timelineDaysMax + Math.floor(pages / 2);
+            document.getElementById('estimatedTimeline').innerText = `${finalTimelineDaysMin} - ${finalTimelineDaysMax} Working Days`;
+        }
+
+        function sendCalculatedQuote() {
+            const projectType = document.querySelector('input[name="projectType"]:checked').value;
+            const pages = document.getElementById('pages').value;
+            const finalPrice = document.getElementById('estimatedPrice').innerText;
+            const finalTimeline = document.getElementById('estimatedTimeline').innerText;
+
+            let details = `Hi ApexByte Solutions! I used your Pricing Calculator on the website. Here is my target project proposal:\n\n`;
+            details += `• Service Type: ${projectType === 'web' ? 'Website / Web App' : 'Mobile Application'}\n`;
+            details += `• Size: ${pages} Screens / Pages\n`;
+            details += `• Estimate Budget Indicator: $${finalPrice}\n`;
+            details += `• Expected Delivery Timeline: ${finalTimeline}\n\n`;
+            details += `Please let me know how we can start the process!`;
+
+            const encoded = encodeURIComponent(details);
+            window.open(`https://wa.me/${WHATSAPP_NUM}?text=${encoded}`, '_blank');
+        }
+
+        // SCHEDULER SYSTEM VARIABLES
+        let selectedTimeSlotText = "";
+
+        function selectTimeSlot(time) {
+            selectedTimeSlotText = time;
+            
+            // Clean dynamic border styles on slot buttons
+            const buttons = document.querySelectorAll('.time-slot-btn');
+            buttons.forEach(btn => {
+                if (btn.innerText === time) {
+                    btn.classList.add('border-cyan-500', 'text-cyan-400');
+                    btn.classList.remove('border-slate-800', 'text-slate-400');
+                } else {
+                    btn.classList.remove('border-cyan-500', 'text-cyan-400');
+                    btn.classList.add('border-slate-800', 'text-slate-400');
+                }
+            });
+
+            updateSchedulerText();
+        }
+
+        function updateSchedulerText() {
+            const dateInput = document.getElementById('schedulerDate').value;
+            const textPanel = document.getElementById('displaySelectedTime');
+            
+            if (dateInput && selectedTimeSlotText) {
+                textPanel.innerText = `Selected Date: ${dateInput} at Time: ${selectedTimeSlotText}`;
+            } else if (dateInput) {
+                textPanel.innerText = `Date selected: ${dateInput}. Please pick a time slot.`;
+            } else {
+                textPanel.innerText = `Please choose a date and select a time slot.`;
+            }
+        }
+
+        document.getElementById('schedulerDate').addEventListener('change', updateSchedulerText);
+
+        function dispatchScheduler() {
+            const dateVal = document.getElementById('schedulerDate').value;
+            if (!dateVal || !selectedTimeSlotText) {
+                const textPanel = document.getElementById('displaySelectedTime');
+                textPanel.innerText = "❌ Please choose BOTH date and time before continuing!";
+                textPanel.classList.add('text-red-400');
+                return;
+            }
+
+            let msg = `Hi ApexByte Solutions! I would like to book a free 15-minute Strategy Call with your development team:\n\n`;
+            msg += `📅 Date: ${dateVal}\n`;
+            msg += `🕒 Target Slot: ${selectedTimeSlotText} (PKT)\n\n`;
+            msg += `Please send the meeting invitation link to discuss further.`;
+
+            const encoded = encodeURIComponent(msg);
+            window.open(`https://wa.me/${WHATSAPP_NUM}?text=${encoded}`, '_blank');
+        }
+
+        // SWIPEABLE TESTIMONIAL DATA
+        const reviews = [
+            {
+                text: '"ApexByte Solutions ne hamare business ke liye ek high-end NextJS platform build kiya. Unka development speed aur pricing calculator ekdum transparent aur perfect hai. Highly recommended!"',
+                author: "Farhan Shah",
+                role: "CEO, ZEPHYR FASHIONS"
+            },
+            {
+                text: '"Aisay high-performance native-grade applications pure Pakistan me is budget range me engineering karna impossible hai. Client Portal feature se kaam tracking kafi asan ho gaya."',
+                author: "Sarah Jamil",
+                role: "PRODUCT LEAD, PULSE TRACKER"
+            },
+            {
+                text: '"ApexByte built my multi-vendor commerce app in just 12 days. Code optimization is extreme. Absolute standard structure and very easy communication!"',
+                author: "Zain Hashmi",
+                role: "FOUNDER, MARTEX LTD"
+            }
+        ];
+        let currentReviewIndex = 0;
+
+        function showReview() {
+            const txt = document.getElementById('testimonialText');
+            const author = document.getElementById('testimonialAuthor');
+            const role = document.getElementById('testimonialRole');
+
+            txt.innerText = reviews[currentReviewIndex].text;
+            author.innerText = reviews[currentReviewIndex].author;
+            role.innerText = reviews[currentReviewIndex].role;
+        }
+
+        function nextTestimonial() {
+            currentReviewIndex = (currentReviewIndex + 1) % reviews.length;
+            showReview();
+        }
+
+        function prevTestimonial() {
+            currentReviewIndex = (currentReviewIndex - 1 + reviews.length) % reviews.length;
+            showReview();
+        }
+
+        // FAQS TOGGLE ACCORDION
+        function toggleFaq(id) {
+            const ans = document.getElementById(`faq-ans-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+
+            if (ans.style.maxHeight === '0px' || ans.style.maxHeight === '') {
+                ans.style.maxHeight = '200px';
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                ans.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // PORTFOLIO FILTER
+        function filterPortfolio(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const tabs = ['all', 'web', 'mobile'];
+            
+            tabs.forEach(tab => {
+                const btn = document.getElementById(`tab-${tab}`);
+                if (tab === category) {
+                    btn.className = "px-4 py-2 rounded-lg text-xs font-bold text-white bg-cyan-500 transition-all";
+                } else {
+                    btn.className = "px-4 py-2 rounded-lg text-xs font-bold text-slate-400 hover:text-white transition-all";
+                }
+            });
+
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.style.display = 'block';
+                } else if (item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // LEAD FORM TO WHATSAPP API
+        function dispatchWhatsAppForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('form_name').value;
+            const phone = document.getElementById('form_phone').value;
+            const service = document.getElementById('form_service').value;
+            const brief = document.getElementById('form_brief').value;
+
+            let message = `*NEW PROJECT LEAD FROM APEXBYTE SOLUTIONS*\n\n`;
+            message += `👤 *Client Name:* ${name}\n`;
+            message += `📞 *Phone/WhatsApp:* ${phone}\n`;
+            message += `💼 *Service Selected:* ${service}\n\n`;
+            message += `📝 *Project Brief:* \n"${brief}"\n\n`;
+            message += `Please review and contact back.`;
+
+            const encoded = encodeURIComponent(message);
+            window.open(`https://wa.me/${WHATSAPP_NUM}?text=${encoded}`, '_blank');
+        }
+
+        // FLOATING CHATBOT TOGGLE WIDGET
+        function toggleChatbot() {
+            const chat = document.getElementById('chatbotBox');
+            chat.classList.toggle('hidden');
+        }
+
+        // CHAT BOT TRIGGER SELECTIONS
+        function botTrigger(category) {
+            const chatMessages = document.getElementById('chatMessages');
+            let botText = "";
+
+            if (category === 'web') {
+                botText = "Hum lightweight, ultra-secure aur design-rich Next.JS and React websites prepare karte hain. Humara pricing standard $250-450 tak starting hota hai depend on layout size. Kya main apko iska instant estimate prepare kar ke doon?";
+            } else if (category === 'app') {
+                botText = "ApexByte mobile solutions dual platform cross-native apps Flutter and React Native framework ke setup par structure karta hai. Standard hybrid designs completely custom systems compile hotay hain.";
+            } else if (category === 'pricing') {
+                botText = "Aap dynamically humara interactive 'Price Estimator' use kar sakte hain website par! Pages slider and features check box adjust karke accurate instant estimate values unlock karein.";
+            }
+
+            // Append user msg mockup
+            const userMsg = document.createElement('div');
+            userMsg.className = "flex items-start gap-2.5 max-w-[85%] ml-auto justify-end";
+            userMsg.innerHTML = `
+                <div class="bg-cyan-500/10 border border-cyan-500/20 p-3 rounded-2xl rounded-tr-none text-right">
+                    <p class="text-slate-300 font-bold uppercase text-[9px]">Query</p>
+                    <p class="text-slate-200">${category === 'web' ? 'Web Designing Info' : category === 'app' ? 'App Engineering Details' : 'Pricing Matrix Request'}</p>
+                </div>
+            `;
+            chatMessages.appendChild(userMsg);
+
+            // Append bot reply dynamically with short loading lag simulation
+            setTimeout(() => {
+                const botMsg = document.createElement('div');
+                botMsg.className = "flex items-start gap-2.5 max-w-[85%]";
+                botMsg.innerHTML = `
+                    <div class="w-6 h-6 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-[10px] shrink-0 font-bold">A</div>
+                    <div class="bg-slate-900 border border-slate-850 p-3 rounded-2xl rounded-tl-none">
+                        <p class="text-slate-300">${botText}</p>
+                    </div>
+                `;
+                chatMessages.appendChild(botMsg);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }, 400);
+        }
+
+        // Initialize cost calculation on body startup
+        window.onload = function() {
+            calculatePrice();
+        }
+    </script>
+</body>
+</html>
